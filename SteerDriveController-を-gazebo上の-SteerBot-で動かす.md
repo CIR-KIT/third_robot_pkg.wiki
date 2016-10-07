@@ -25,6 +25,7 @@ Gazebo
 ## 残件
 - オドメトリ未実装．
 - `third_robot_steer_drive_controller.yaml` のパラメータが冗長．
+- 前輪の上にLRFがある．見えなくなるようにうまく書き直す．
 - 要コードリファクタ．
 - rviz上ではタイヤもステアも回転しない．
   - 現状 `virtual joint` はインターフェースとして登録していないので，`joint_state_controller`で最新値を拾ってくれない．
