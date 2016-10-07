@@ -15,12 +15,17 @@ Gazebo
 
 ## 手順
 - `add_steer_drive_controller`ブランチに切り替える．
-- `roslaunch third_robot_gazebo third_robot_world.launch`
-  - `Loaded gazebo_ros_control.`が出たらSteerBotの読み込みに成功．
-  - `Finished controller initialization`が出たらSteerDriveControllerの読み込みに成功．
-- `roslaunch steer_drive_controller steer_drive_test_setting.launch`
-  - `Started controllers: steer_drive_controller, joint_state_controller`が出たらSteerDriveControllerのspawn成功．
-- `steer_drive_controller/cmd_vel`に向けてteleopする．
+- Gazeboを起動する．
+  - `roslaunch third_robot_gazebo third_robot_world.launch`
+    - `Loaded gazebo_ros_control.`が出たらSteerBotの読み込みに成功．
+    - `Finished controller initialization`が出たらSteerDriveControllerの読み込みに成功．
+- コントローラをSpawnする．
+  - `roslaunch steer_drive_controller steer_drive_test_setting.launch`
+    - `Started controllers: steer_drive_controller, joint_state_controller`が出たらSteerDriveControllerのspawn成功．
+- teleopeする．
+  - トピック: `steer_drive_controller/cmd_vel`
+- rvizで見る．
+  - `roslaunch third_robot_rviz_test.launch`
 
 ## 残件
 - オドメトリ未実装．
