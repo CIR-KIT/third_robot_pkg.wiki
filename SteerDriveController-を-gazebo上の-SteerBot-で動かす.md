@@ -25,7 +25,7 @@ Gazebo
 - teleopeする．
   - トピック: `steer_drive_controller/cmd_vel`
 - rvizで見る．
-  - `roslaunch third_robot_rviz_test.launch`
+  - `roslaunch third_robot_gazebo third_robot_rviz_test.launch`
 
 ## 残件
 - オドメトリ未実装．
